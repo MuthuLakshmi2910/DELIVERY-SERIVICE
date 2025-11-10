@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            
+                }
+        .nav-link {
+            font-size: 1.25em;
+            color:rgb(255, 0, 0);
+            font-weight: bold;
+            text-decoration: none;
+        }
+        .nav-link :hover {
+            color: #c10000;
+        }
+        .tab{
+            background-image: url(box.png);
+        }
+        button{
+            background: linear-gradient(rgb(255, 42, 42),rgb(43, 39, 39));
+            color:aliceblue
+        }
+    </style>
+</head>
+<body>
+    <table width="100%" cellpadding="20" align="center" bgcolor="black">
+        <tr align="center">
+            <td>
+                <img src="logo.png" alt="Logo" align="left" width="50%" class="logo" align="center">
+            </td>
+            <td>
+                <a href="home.html" class="nav-link">
+                    <font size="4" color="white">
+                        <b>Home</b>
+                </a></td>
+                <td>
+                &nbsp;&nbsp;<a href="about.html" class="nav-link">
+                    <font size="4" color="white">
+                        <b>About us</b>
+                </a></td>
+                <td>
+                &nbsp;&nbsp;<a href="service.html" class="nav-link">
+                    <font size="4" color="white">
+                        <b>Service</b>
+                </a></td>
+                <td>
+                &nbsp;&nbsp;<a href="booking.html" class="nav-link">
+                    <font size="4" color="white">
+                        <b>Booking</b>
+                </a></td>
+                <td>
+                &nbsp;&nbsp;<a href="contactus.html" class="nav-link">
+                    <font size="4" color="white">
+                        <b>
+                            Contact us
+                        </b>
+                </a>
+                </font></td>
+            </td>
+            </td>
+        </tr>
+    </table>
+   
+
+    <hr size="2" color="blue">
+    <br><br><br>
+  
+   
+    <table width="70%" align="center" cellpadding="10" class="tab">
+        <tr align="center">
+            <form action="sql.php" method="post">
+                <td>
+                    <fieldset>
+                        <legend>
+                            <font size="6">Name</font>
+                        </legend>
+                        <input type="text" name="name" placeholder="Enter Your Name" required>
+                    </fieldset>
+                </td>
+            <td >
+                    <fieldset>
+                        <legend>
+                            <font size="6">Mobile</font>
+                        </legend>
+                        <input type="text" name="mobile" placeholder="Enter Your Number" required>
+                    </fieldset>
+                </td>
+            <td >
+                    <fieldset>
+                        <legend>
+                            <font size="6">From</font>
+                        </legend>
+                        <input type="text" name="start" placeholder="Enter Location" required>
+                    </fieldset>
+                </td>
+            <td >
+                    <fieldset>
+                        <legend>
+                            <font size="6">To</font>
+                        </legend>
+                        <input type="text" name="end" placeholder="Enter Location" required>
+                    </fieldset>
+                </td>
+            <td >
+                    <fieldset>
+                        <legend>
+                            <font size="6">Date</font>
+                        </legend>
+                        <input type="date" name="date" placeholder="Enter date" required>
+                    </fieldset>
+                </td>
+            <td >
+                    <button>
+                        <font size="5">Book Now</font>
+                    </button>
+                </td>
+            </form>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
